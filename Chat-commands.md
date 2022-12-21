@@ -10,9 +10,13 @@ Chat command prefix depends on environment variable, default is '!'
 
 ### Help
 
+Shows help
+
 `!help`
 
 ### Register:
+
+Register user for specific game. User can be registered to each available game once
 
 `!register|{game}|{...}`
 
@@ -46,6 +50,8 @@ Example:
 
 ### Unregister:
 
+Unregister from game
+
 `!unregister|{?game}`
 
 Example: 
@@ -62,6 +68,8 @@ Example:
 
 ### Update:
 
+Manual update all games the user is registered. Automatic updated depends on the value set in env variable
+
 `!update`
 
 
@@ -69,6 +77,11 @@ Example:
 
 
 ### Show & Hide:
+
+Show or hide certain types from games. Help command provides a better documentation.
+
+`!show|lol|rank_solo`
+`!hide|lol|rank_group`
 
 
 
