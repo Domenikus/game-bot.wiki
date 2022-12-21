@@ -8,7 +8,7 @@ Chat command prefix depends on environment variable, default is '!'
 
 **Available platforms:** origin, xbl, psn
 
-### Help
+### Help:
 
 Shows help
 
