@@ -4,16 +4,20 @@ Chat command prefix depends on environment variable, default is '!'
 
 ## User commands:
 
-### Register
+**Available games:** apex, lol, tft
 
-Available games: apex, lol, tft
+**Available platforms:** origin, xbl, psn
+
+### Help
+
+`!help`
+
+### Register:
 
 `!register|{game}|{...}`
 
 
 **Apex Legends:**
-
-Available platforms: origin, xbl, psn
 
 `!register|apex|{playerName}|{plattform}`
 
@@ -28,6 +32,7 @@ Example:
 Example:
 `!register|lol|Faker`
 
+
 **Teamfight Tactics**
 
 `!register|tft|{playerName}|`
@@ -36,15 +41,30 @@ Example:
 `!register|tft|Faker`
 
 
-### Unregister
+***
+
+
+### Unregister:
 
 `!unregister|{?game}`
 
-### Update
+Example: 
 
-### Show & Hide
+**League of Legends**
+`!unregister|lol`
 
-## Admin commands:
+**All games**
+`!unregister`
+
+
+***
+
+
+### Update:
+
+`!update`
+
+### Show & Hide:
 
 
 
