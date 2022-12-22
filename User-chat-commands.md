@@ -77,6 +77,7 @@ Manual update all games the user is registered. Automatic updated depends on the
 Show or hide certain types from games. Help command provides a better documentation.
 
 `!show|lol|rank_solo`
+
 `!hide|lol|rank_group`
 
 
