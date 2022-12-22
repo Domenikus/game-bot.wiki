@@ -1,5 +1,3 @@
-# Bot chat commands
-
 Chat command prefix depends on environment variable, default is '!'
 
 ## User commands:
