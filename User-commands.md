@@ -1,7 +1,5 @@
 Chat command prefix depends on environment variable, default is '!'
 
-## User commands
-
 **Available games:** apex, lol, tft
 
 **Available platforms:** origin, xbl, psn
