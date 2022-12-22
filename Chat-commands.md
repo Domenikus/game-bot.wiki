@@ -1,18 +1,18 @@
 Chat command prefix depends on environment variable, default is '!'
 
-## User commands:
+## User commands
 
 **Available games:** apex, lol, tft
 
 **Available platforms:** origin, xbl, psn
 
-### Help:
+### Help
 
 Shows help
 
 `!help`
 
-### Register:
+### Register
 
 Register user for specific game. User can be registered to each available game once
 
@@ -46,7 +46,7 @@ Example:
 ***
 
 
-### Unregister:
+### Unregister
 
 Unregister from game
 
@@ -64,7 +64,7 @@ Example:
 ***
 
 
-### Update:
+### Update
 
 Manual update all games the user is registered. Automatic updated depends on the value set in env variable
 
@@ -74,7 +74,7 @@ Manual update all games the user is registered. Automatic updated depends on the
 ***
 
 
-### Show & Hide:
+### Show & Hide
 
 Show or hide certain types from games. Help command provides a better documentation.
 
