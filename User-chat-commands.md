@@ -27,18 +27,18 @@ Example:
 
 **League of Legends**
 
-`!register|lol|{playerName}|`
+`!register|lol|{playerName#EUW}|`
 
 Example:
-`!register|lol|Faker`
+`!register|lol|Faker#1234`
 
 
 **Teamfight Tactics**
 
-`!register|tft|{playerName}|`
+`!register|tft|{playerName#1234}|`
 
 Example:
-`!register|tft|Faker`
+`!register|tft|Faker#1234`
 
 
 ***
